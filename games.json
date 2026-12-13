@@ -36,6 +36,15 @@
     "facts": ["1-2 players", "Ages 5+", "Works offline"]
   },
   {
+    "id": "eink-connect-four",
+    "section": "eink",
+    "title": "Connect Four",
+    "url": "https://weilidai2001.github.io/eink-connect-four/",
+    "repo": "https://github.com/weilidai2001/eink-connect-four",
+    "blurb": "Drop discs and get four in a row. Share one tablet, play a friend on another device, or take on ten computer friends from Sleepy Snail to Wise Owl.",
+    "facts": ["1-2 players", "Ages 5+", "Works offline"]
+  },
+  {
     "id": "eink-london-landlord",
     "section": "eink",
     "title": "London Landlord",

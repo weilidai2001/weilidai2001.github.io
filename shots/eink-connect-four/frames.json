@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Hint says when to block, and where"
+    },
+    {
+      "file": "2.png",
+      "caption": "Ten computer friends, from age five to grown-up"
+    },
+    {
+      "file": "3.png",
+      "caption": "Four in a row wins, and the next friend is waiting"
+    },
+    {
+      "file": "4.png",
+      "caption": "Two players share one tablet and keep score"
+    },
+    {
+      "file": "5.png",
+      "caption": "Or play on two devices with a four-digit room code"
+    }
+  ]
+}
