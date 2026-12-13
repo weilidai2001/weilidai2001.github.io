@@ -1,0 +1,19 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "The rat is weakest, but it can take the elephant"
+    },
+    {
+      "file": "2.png",
+      "caption": "Tap an animal to see where it can go"
+    },
+    {
+      "file": "3.png",
+      "caption": "The rules, explained with pictures"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Four spellings of a word: tap the right one"
+    },
+    {
+      "file": "2.png",
+      "caption": "A wrong pick shows the right spelling"
+    },
+    {
+      "file": "3.png",
+      "caption": "Words for each school year, Reception to Year 7"
+    }
+  ]
+}

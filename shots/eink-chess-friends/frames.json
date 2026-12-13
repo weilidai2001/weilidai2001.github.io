@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Playing Clever Rabbit: good moves get a cheer"
+    },
+    {
+      "file": "2.png",
+      "caption": "A warning before you leave a piece to be taken"
+    },
+    {
+      "file": "3.png",
+      "caption": "Ten computer friends, each one a bit harder"
+    },
+    {
+      "file": "4.png",
+      "caption": "Twelve challenges, up to three stars a round"
+    },
+    {
+      "file": "5.png",
+      "caption": "Jump the knight to collect every star"
+    }
+  ]
+}

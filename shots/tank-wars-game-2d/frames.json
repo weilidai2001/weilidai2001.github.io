@@ -1,0 +1,15 @@
+{
+  "device": "laptop",
+  "width": 800,
+  "height": 600,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Two players defend the eagle from enemy tanks"
+    },
+    {
+      "file": "2.png",
+      "caption": "One to three players on one keyboard"
+    }
+  ]
+}

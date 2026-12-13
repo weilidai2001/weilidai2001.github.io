@@ -1,0 +1,14 @@
+{
+  "name": "eink-games-homepage",
+  "private": true,
+  "description": "Index of Weili's browser games, made for black-and-white e-ink tablets (Boox Note Air 2).",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8660 --bind 127.0.0.1",
+    "shots": "node tools/shoot.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.0"
+  }
+}

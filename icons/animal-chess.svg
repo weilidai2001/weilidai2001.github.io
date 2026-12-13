@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26">
+  <rect width="26" height="26" rx="4.5" fill="#fff"/>
+  <rect x="0.8" y="0.8" width="24.4" height="24.4" rx="3.8" fill="none" stroke="#000" stroke-width="1.2"/>
+  <circle cx="13" cy="13" r="10.6" fill="#000"/>
+  <path fill="#fff" shape-rendering="crispEdges" d="M6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM15 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM5 6h1v1h-1zM7 6h5v1h-5zM14 6h5v1h-5zM20 6h1v1h-1zM4 7h1v1h-1zM6 7h2v1h-2zM11 7h4v1h-4zM18 7h2v1h-2zM21 7h1v1h-1zM5 8h2v1h-2zM19 8h2v1h-2zM4 9h2v1h-2zM20 9h2v1h-2zM5 10h1v1h-1zM8 10h2v1h-2zM16 10h2v1h-2zM20 10h1v1h-1zM4 11h2v1h-2zM20 11h2v1h-2zM5 12h1v1h-1zM11 12h4v1h-4zM20 12h1v1h-1zM4 13h2v1h-2zM12 13h2v1h-2zM20 13h2v1h-2zM5 14h1v1h-1zM11 14h1v1h-1zM14 14h1v1h-1zM20 14h1v1h-1zM4 15h2v1h-2zM10 15h1v1h-1zM15 15h1v1h-1zM20 15h2v1h-2zM5 16h2v1h-2zM19 16h2v1h-2zM4 17h1v1h-1zM6 17h2v1h-2zM11 17h4v1h-4zM18 17h2v1h-2zM21 17h1v1h-1zM5 18h1v1h-1zM7 18h5v1h-5zM14 18h5v1h-5zM20 18h1v1h-1zM6 19h1v1h-1zM8 19h1v1h-1zM10 19h1v1h-1zM12 19h2v1h-2zM15 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1z"/>
+</svg>

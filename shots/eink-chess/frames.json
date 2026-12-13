@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Two players take turns on one tablet"
+    },
+    {
+      "file": "2.png",
+      "caption": "Tap a piece to see where it can go"
+    },
+    {
+      "file": "3.png",
+      "caption": "Face to face: Black's pieces turn to face Black"
+    },
+    {
+      "file": "4.png",
+      "caption": "A pawn that reaches the end becomes a new piece"
+    },
+    {
+      "file": "5.png",
+      "caption": "Play on two devices with a four-digit room code"
+    }
+  ]
+}

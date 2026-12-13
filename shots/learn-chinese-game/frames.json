@@ -1,0 +1,19 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Fire and mountain make the word volcano"
+    },
+    {
+      "file": "2.png",
+      "caption": "Pick what this character means"
+    },
+    {
+      "file": "3.png",
+      "caption": "Right answer marked, with how to say it"
+    }
+  ]
+}

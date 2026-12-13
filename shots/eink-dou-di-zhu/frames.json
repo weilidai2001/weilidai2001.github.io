@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Beat the last play with a bigger set, or pass"
+    },
+    {
+      "file": "2.png",
+      "caption": "Bid 1, 2 or 3 to become the landlord"
+    },
+    {
+      "file": "3.png",
+      "caption": "Hint picks cards for you; picked cards turn black"
+    },
+    {
+      "file": "4.png",
+      "caption": "The rocket beats everything and doubles the score"
+    },
+    {
+      "file": "5.png",
+      "caption": "Round over: the score is the bid, doubled per bomb"
+    }
+  ]
+}

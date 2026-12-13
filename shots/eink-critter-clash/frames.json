@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Grow your creature, then pick a move"
+    },
+    {
+      "file": "2.png",
+      "caption": "Pick a partner: Emberpup, Spout or Sproutcub"
+    },
+    {
+      "file": "3.png",
+      "caption": "Tap creatures in your hand to build a team"
+    },
+    {
+      "file": "4.png",
+      "caption": "Fire beats leaf, so the attack is super strong"
+    },
+    {
+      "file": "5.png",
+      "caption": "The Critter book shows every creature and move"
+    }
+  ]
+}

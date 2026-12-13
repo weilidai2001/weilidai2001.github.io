@@ -1,0 +1,23 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Beat the last play with the same shape, or pass"
+    },
+    {
+      "file": "2.png",
+      "caption": "Join with the room code; the host picks the rules"
+    },
+    {
+      "file": "3.png",
+      "caption": "Tap cards to pick them, or let Hint suggest a play"
+    },
+    {
+      "file": "4.png",
+      "caption": "The others pay the winner a point per card left"
+    }
+  ]
+}

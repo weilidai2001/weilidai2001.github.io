@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Take turns firing: X is a hit, a dot is a miss"
+    },
+    {
+      "file": "2.png",
+      "caption": "Read out the room code to the other player"
+    },
+    {
+      "file": "3.png",
+      "caption": "Type the room code on the other device"
+    },
+    {
+      "file": "4.png",
+      "caption": "Tap squares to place your ships, or Shuffle"
+    },
+    {
+      "file": "5.png",
+      "caption": "Sink all five ships to win"
+    }
+  ]
+}

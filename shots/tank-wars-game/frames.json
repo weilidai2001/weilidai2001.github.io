@@ -1,0 +1,15 @@
+{
+  "device": "laptop",
+  "width": 800,
+  "height": 600,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Two players, split screen, destroy an enemy tank"
+    },
+    {
+      "file": "2.png",
+      "caption": "Full map view: the whole arena from above"
+    }
+  ]
+}

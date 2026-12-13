@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Kit lands on Ava's street and pays her £465 rent"
+    },
+    {
+      "file": "2.png",
+      "caption": "Two to four players each pick a token"
+    },
+    {
+      "file": "3.png",
+      "caption": "Land on a free street: buy it or auction it"
+    },
+    {
+      "file": "4.png",
+      "caption": "Tap a street to see its deed and rent table"
+    },
+    {
+      "file": "5.png",
+      "caption": "If nobody buys it, everyone bids at auction"
+    }
+  ]
+}

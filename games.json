@@ -1,0 +1,110 @@
+[
+  {
+    "id": "eink-chess",
+    "section": "eink",
+    "title": "E-ink Chess",
+    "url": "https://weilidai2001.github.io/eink-chess/",
+    "repo": "https://github.com/weilidai2001/eink-chess",
+    "blurb": "Full-rules chess for two. Share one tablet face to face, or play a friend on a laptop over the internet.",
+    "facts": ["2 players", "1 tablet or 2 devices", "Works offline"]
+  },
+  {
+    "id": "eink-chess-friends",
+    "section": "eink",
+    "title": "Chess Friends",
+    "url": "https://weilidai2001.github.io/eink-chess-friends/",
+    "repo": "https://github.com/weilidai2001/eink-chess-friends",
+    "blurb": "Chess practice for children: twelve piece-by-piece challenges, then ten computer friends from Sleepy Pawn to Grandmaster.",
+    "facts": ["1 player", "Ages 5+", "Works offline"]
+  },
+  {
+    "id": "animal-chess",
+    "section": "eink",
+    "title": "Animal Chess",
+    "url": "https://weilidai2001.github.io/animal-chess/",
+    "repo": "https://github.com/weilidai2001/animal-chess",
+    "blurb": "Jungle (Dou Shou Qi): walk an animal into the other den. The rat beats the elephant, and lions and tigers leap the river.",
+    "facts": ["2 players", "1 tablet", "Works offline"]
+  },
+  {
+    "id": "eink-london-landlord",
+    "section": "eink",
+    "title": "London Landlord",
+    "url": "https://weilidai2001.github.io/eink-london-landlord/",
+    "repo": "https://github.com/weilidai2001/eink-london-landlord",
+    "blurb": "Buy London streets, charge rent, build houses and hotels, and bankrupt everyone else. Pass the tablet round.",
+    "facts": ["2-4 players", "1 tablet", "Works offline"]
+  },
+  {
+    "id": "eink-battleship",
+    "section": "eink",
+    "title": "E-ink Battleship",
+    "url": "https://weilidai2001.github.io/eink-battleship/",
+    "repo": "https://github.com/weilidai2001/eink-battleship",
+    "blurb": "Hide your fleet, then take turns calling shots until one fleet is gone. One device each.",
+    "facts": ["2 players", "2 devices", "Needs internet"]
+  },
+  {
+    "id": "eink-critter-clash",
+    "section": "eink",
+    "title": "Critter Clash",
+    "url": "https://weilidai2001.github.io/eink-critter-clash/",
+    "repo": "https://github.com/weilidai2001/eink-critter-clash",
+    "blurb": "A creature card battle simple enough for a five-year-old: pick a partner, grow it, and knock out the other team.",
+    "facts": ["2 players", "2 devices", "Needs internet"]
+  },
+  {
+    "id": "eink-dou-di-zhu",
+    "section": "eink",
+    "title": "Dou Dizhu 斗地主",
+    "url": "https://weilidai2001.github.io/eink-dou-di-zhu/",
+    "repo": "https://github.com/weilidai2001/eink-dou-di-zhu",
+    "blurb": "Fight the Landlord: bid for the landlord's cards, then race to empty your hand. Play two computers, or friends on their own devices.",
+    "facts": ["1-3 players", "Computers fill empty seats", "Offline vs computer"]
+  },
+  {
+    "id": "eink-pao-de-kuai",
+    "section": "eink",
+    "title": "Pao De Kuai 跑得快",
+    "url": "https://weilidai2001.github.io/eink-pao-de-kuai/",
+    "repo": "https://github.com/weilidai2001/eink-pao-de-kuai",
+    "blurb": "Run Fast: beat the last play or pass, and be the first to get rid of every card.",
+    "facts": ["2-4 players", "1 device each", "Needs internet"]
+  },
+  {
+    "id": "learn-chinese-game",
+    "section": "learn",
+    "title": "Learn Chinese Characters",
+    "url": "https://weilidai2001.github.io/learn-chinese-game/",
+    "repo": "https://github.com/weilidai2001/learn-chinese-game",
+    "blurb": "A first 100 Simplified Chinese characters, then the words and sentences they build. One card at a time, no timer, no score.",
+    "facts": ["1 player", "Beginners"]
+  },
+  {
+    "id": "spelling-game",
+    "section": "learn",
+    "title": "Spelling Practice",
+    "url": "https://weilidai2001.github.io/spelling-game/",
+    "repo": "https://github.com/weilidai2001/spelling-game",
+    "blurb": "Pick the right spelling out of four, Reception to Year 7. Words you miss come back until you get them.",
+    "facts": ["1 player", "Ages 4-12"]
+  },
+  {
+    "id": "tank-wars-game-2d",
+    "section": "laptop",
+    "title": "Battle City 2D",
+    "url": "https://weilidai2001.github.io/tank-wars-game-2d/",
+    "repo": "https://github.com/weilidai2001/tank-wars-game-2d",
+    "blurb": "Classic arcade tank battles for one to three players on one keyboard.",
+    "facts": ["1-3 players", "Keyboard"]
+  },
+  {
+    "id": "tank-wars-game",
+    "section": "laptop",
+    "title": "Iron Sight: 3D Tank Wars",
+    "url": "https://weilidai2001.github.io/tank-wars-game/",
+    "repo": "https://github.com/weilidai2001/tank-wars-game",
+    "blurb": "3D tank battles: solo with an AI wingman, or up to four players split-screen.",
+    "facts": ["1-4 players", "Keyboard or gamepad"]
+  }
+]
