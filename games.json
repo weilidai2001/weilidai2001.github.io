@@ -27,6 +27,15 @@
     "facts": ["2 players", "1 tablet", "Works offline"]
   },
   {
+    "id": "eink-gomoku",
+    "section": "eink",
+    "title": "Gomoku 五子棋",
+    "url": "https://weilidai2001.github.io/eink-gomoku/",
+    "repo": "https://github.com/weilidai2001/eink-gomoku",
+    "blurb": "Five in a row: take turns placing stones, first to line up five wins. Play a friend, or ten computer levels from a sleepy panda to a grown-up club player.",
+    "facts": ["1-2 players", "Ages 5+", "Works offline"]
+  },
+  {
     "id": "eink-london-landlord",
     "section": "eink",
     "title": "London Landlord",
