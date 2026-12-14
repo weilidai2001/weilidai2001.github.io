@@ -1,5 +1,9 @@
-/* E-ink first: pure black and white, no animation, no hover effects, big tap targets.
-   Written for the Boox WebView too: no inset, aspect-ratio, min()/max()/clamp() or flex gap. */
+/* E-ink first: pure black and white, no animation, no hover effects, big tap targets, and one
+   screen with nothing to scroll: tap a tile and its game shows below, in place.
+   Fits a Boox Note Air 2 (702 x 936 CSS px) and the Kindle Paperwhite kiosk (536 x 680).
+   What changes on a tap has square corners: a rounded corner is anti-aliased into greys, and any
+   new grey makes the panel use its slow full-grey refresh instead of the quick black-and-white one.
+   Written for the Boox WebView too: no grid, inset, aspect-ratio, min()/max()/clamp() or flex gap. */
 
 *,
 *::before,
@@ -15,7 +19,7 @@ body {
   margin: 0;
   background: #fff;
   color: #000;
-  font: 600 17px/1.35 system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font: 600 16px/1.3 system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
 }
@@ -23,7 +27,7 @@ body {
 body {
   max-width: 1240px;
   margin: 0 auto;
-  padding: 16px 12px 24px;
+  padding: 6px 8px 8px;
 }
 
 a {
@@ -32,28 +36,40 @@ a {
 
 h1,
 h2,
-h3,
-p {
+p,
+figure {
   margin: 0;
 }
 
-button {
+button,
+.btn {
+  display: inline-block;
   font: inherit;
+  font-weight: 700;
+  line-height: 38px;
   color: #000;
   background: #fff;
   border: 3px solid #000;
-  border-radius: 10px;
-  min-height: 48px;
-  padding: 0 14px;
+  min-height: 44px;
+  padding: 0 12px;
+  text-decoration: none;
   cursor: pointer;
   touch-action: manipulation;
 }
 
-/* Immediate feedback matters on a slow panel. */
+/* Immediate feedback matters on a slow panel; the picked tab stays inverted. */
 button:active,
-.play:active {
+.btn:active,
+.btn.on,
+.tile:active,
+.tile.on {
   background: #000;
   color: #fff;
+}
+
+.play:active {
+  background: #fff;
+  color: #000;
 }
 
 button:focus,
@@ -64,100 +80,129 @@ a:focus {
 button:focus-visible,
 a:focus-visible {
   outline: 3px solid #000;
-  outline-offset: 3px;
+  outline-offset: 2px;
 }
 
 [hidden] {
   display: none !important;
 }
 
-/* Header */
+/* Header: one row */
 
 .head {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
+  justify-content: space-between;
 }
 
-.logo {
+.brand {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.brand img {
   flex: 0 0 auto;
-  margin: 2px 14px 0 0;
+  margin-right: 10px;
 }
 
 h1 {
-  font-size: 34px;
+  font-size: 25px;
   line-height: 1.1;
   font-weight: 800;
+  white-space: nowrap;
 }
 
-.lead {
-  margin-top: 6px;
-  font-weight: 500;
+.tools {
+  flex: 0 0 auto;
 }
 
-.bar {
+.tools .btn,
+.tools button {
+  margin-left: 6px;
+}
+
+/* Tiles: every game on one screen, five a row (seven on a wide screen). */
+
+.tiles {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 14px;
-  padding: 10px 0;
-  border-top: 3px solid #000;
-  border-bottom: 3px solid #000;
+  margin: 4px -3px 0;
 }
 
-.bar nav a {
-  display: inline-block;
-  margin-right: 18px;
-  padding: 10px 0;
-  font-weight: 700;
-}
-
-.tools button {
-  margin: 4px 0 4px 8px;
-}
-
-/* Sections */
-
-.group {
-  margin-top: 26px;
-}
-
-h2 {
-  font-size: 26px;
-  font-weight: 800;
-}
-
-.note {
-  margin: 2px 0 12px;
-  font-weight: 500;
-}
-
-.list {
-  margin: 0 -8px;
-}
-
-/* One game */
-
-.game {
+.tile {
   display: flex;
-  margin: 0 8px 16px;
-  padding: 14px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: calc(20% - 6px);
+  height: 80px;
+  margin: 3px;
+  padding: 2px 3px;
   border: 3px solid #000;
-  border-radius: 14px;
-  page-break-inside: avoid;
+  text-align: center;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.15;
+  font-weight: 700;
+  overflow: hidden;
+  touch-action: manipulation;
+}
+
+.tile img {
+  flex: 0 0 auto;
+  margin-bottom: 3px;
+}
+
+/* Set by js/home.js when the rows of tiles would leave the picture too little room. */
+.compact .tile {
+  height: 62px;
+  font-size: 13px;
+  line-height: 1.1;
+}
+
+.compact .tile img {
+  width: 26px;
+  height: 26px;
+  margin-bottom: 2px;
+}
+
+/* Laptop games: dashed, as they are not for e-ink. */
+.tile.laptop {
+  border-style: dashed;
+}
+
+/* Panels: one game at a time. With scripts off they all show, one under another. */
+
+.panels {
+  margin-top: 4px;
+}
+
+.panel {
+  display: flex;
+  margin-bottom: 8px;
+  padding: 10px;
+  border: 3px solid #000;
+}
+
+.js .panel {
+  display: none;
+  margin-bottom: 0;
+}
+
+.js .panel.on {
+  display: flex;
 }
 
 .shots {
   flex: 0 0 auto;
+  align-self: flex-start; /* its own height, not the words' */
   width: 244px;
-  margin: 0 16px 0 0;
+  margin-right: 12px;
 }
 
 .frame {
-  position: relative;
   border: 2px solid #000;
-  border-radius: 6px;
-  overflow: hidden;
   background: #fff;
 }
 
@@ -180,12 +225,11 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .pager button {
-  width: 52px;
-  min-height: 44px;
+  width: 44px;
   padding: 0;
 }
 
@@ -194,36 +238,25 @@ h2 {
   margin: 0 auto;
 }
 
-.dots {
-  font-size: 0;
-  text-align: center;
-}
-
-.dot {
-  display: inline-block;
-  width: 13px;
-  height: 13px;
-  margin: 0 4px;
-  border: 2px solid #000;
-  border-radius: 50%;
-  vertical-align: middle;
-}
-
-.dot.on {
-  background: #000;
-}
-
-figcaption {
-  margin-top: 8px;
+.count {
+  white-space: nowrap;
   font-size: 15px;
-  line-height: 1.3;
+  font-weight: 700;
+}
+
+/* Three lines, always, so stepping through the pictures never moves anything. */
+figcaption {
+  height: 3.75em;
+  margin-top: 6px;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.25;
   font-weight: 600;
 }
 
 .shots.none {
   height: 320px;
   border: 2px dashed #000;
-  border-radius: 6px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -236,85 +269,82 @@ figcaption {
   flex-direction: column;
 }
 
-h3 {
+.panel h2 {
   display: flex;
   align-items: center;
-  font-size: 25px;
+  font-size: 23px;
   line-height: 1.15;
   font-weight: 800;
 }
 
-h3 a {
-  text-decoration: none;
+.panel h2 .icon {
+  flex: 0 0 auto;
+  margin-right: 10px;
 }
 
-.icon {
-  flex: 0 0 auto;
-  margin-right: 12px;
+.warn {
+  margin-top: 8px;
+  padding: 4px 8px;
+  border: 2px dashed #000;
+  font-size: 14px;
 }
 
 .blurb {
-  margin-top: 10px;
+  margin-top: 8px;
   font-weight: 500;
 }
 
 .facts {
-  margin: 12px 0 0;
+  margin: 8px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .facts li {
   display: inline-block;
-  margin: 0 6px 6px 0;
-  padding: 3px 10px;
+  margin: 0 5px 5px 0;
+  padding: 2px 8px;
   border: 2px solid #000;
   border-radius: 999px;
-  font-size: 15px;
+  font-size: 14px;
 }
 
+/* Play sits at the bottom of the panel, level with the end of the pictures. */
 .play {
   display: block;
-  margin-top: 16px;
-  padding: 13px 10px;
+  margin-top: auto;
+  padding: 11px 10px;
   background: #000;
   color: #fff;
   border: 3px solid #000;
-  border-radius: 12px;
   text-align: center;
   text-decoration: none;
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 800;
 }
 
-/* Pushes Play to the bottom of the card, level with the end of the pictures. */
 .info .facts {
-  margin-bottom: auto;
+  margin-bottom: 10px;
 }
 
 .source {
   display: block;
-  margin-top: 10px;
-  padding: 6px 0;
-  font-size: 15px;
+  padding: 8px 0 0;
+  font-size: 14px;
   text-align: center;
 }
 
-footer {
-  margin-top: 30px;
-  padding-top: 14px;
-  border-top: 3px solid #000;
+.help {
+  display: block;
 }
 
-footer p {
-  margin-top: 8px;
+.js .help.on {
+  display: block;
+}
+
+.help p {
+  margin-top: 10px;
   font-weight: 500;
-}
-
-footer a {
-  display: inline-block;
-  padding: 8px 0;
-  font-weight: 700;
 }
 
 /* Full-screen flash to clear e-ink ghosting. */
@@ -332,37 +362,42 @@ footer a {
   background: #fff;
 }
 
-/* Wide screens (a laptop, or a big tablet sideways): two games a row. */
-@media (min-width: 1100px) {
-  .list {
-    display: flex;
-    flex-wrap: wrap;
-  }
-
-  .game {
-    width: calc(50% - 16px);
+/* A tablet sideways, or a laptop: seven tiles a row. */
+@media (min-width: 800px) {
+  .tile {
+    width: calc(14.2857% - 6px);
   }
 }
 
-/* Phones: picture above the words. */
-@media (max-width: 560px) {
-  .game {
+/* Phones: picture above the words, and scrolling is fine. */
+@media (max-width: 479px) {
+  .tile {
+    width: calc(33.333% - 6px);
+  }
+
+  .panel,
+  .js .panel.on {
     display: block;
   }
 
   .shots {
-    margin: 0 auto 14px;
+    margin: 0 auto 12px;
   }
 
-  .tools button {
-    margin-left: 0;
-    margin-right: 8px;
+  h1 {
+    font-size: 21px;
   }
 }
 
 @media print {
   .tools,
-  .pager {
+  .pager,
+  .tiles {
     display: none;
+  }
+
+  .js .panel {
+    display: flex;
+    margin-bottom: 8px;
   }
 }
