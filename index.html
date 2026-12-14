@@ -876,6 +876,10 @@ figcaption {
     tabs[id].setAttribute('aria-selected', 'true');
 
     var fig = panels[id].querySelector('.shots[data-frames]');
+    // Hidden panels' pictures are lazy, so they wait; this one is needed now, not after the
+    // page's load event.
+    var pic = fig && fig.querySelector('img');
+    if (pic && pic.getAttribute('loading') === 'lazy') pic.setAttribute('loading', 'eager');
     if (fig && !shows[id]) {
       var name = panels[id].querySelector('h2');
       shows[id] = new Show(fig, name ? name.textContent : 'this game');
