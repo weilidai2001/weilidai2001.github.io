@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Rule out: cross numbers off in a square until one is left"
+    },
+    {
+      "file": "2.png",
+      "caption": "Hint shows where to look and why, then fills it in"
+    },
+    {
+      "file": "3.png",
+      "caption": "Ten animal friends, from 4x4 at age five to 9x9 for grown-ups"
+    },
+    {
+      "file": "4.png",
+      "caption": "Solve three and the next friend is waiting"
+    },
+    {
+      "file": "5.png",
+      "caption": "Up to 9x9, with a scratch pad in every square"
+    }
+  ]
+}

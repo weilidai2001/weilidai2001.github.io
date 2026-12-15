@@ -109,6 +109,15 @@
     "facts": ["1-2 players", "Ages 5+", "Works offline"]
   },
   {
+    "id": "eink-sudoku",
+    "section": "eink",
+    "title": "Sudoku",
+    "url": "https://weilidai2001.github.io/eink-sudoku/",
+    "repo": "https://github.com/weilidai2001/eink-sudoku",
+    "blurb": "Put 1 to 4 in every row, column and box, then work up to 9x9. Cross numbers off in each square's scratch pad, and hints say where to look and why.",
+    "facts": ["1 player", "Ages 5+", "Works offline"]
+  },
+  {
     "id": "learn-chinese-game",
     "section": "learn",
     "title": "Learn Chinese Characters",
