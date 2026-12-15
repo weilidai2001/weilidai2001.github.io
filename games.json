@@ -100,6 +100,15 @@
     "facts": ["2-4 players", "1 device each", "Needs internet"]
   },
   {
+    "id": "eink-word-tiles",
+    "section": "eink",
+    "title": "Word Tiles",
+    "url": "https://weilidai2001.github.io/eink-word-tiles/",
+    "repo": "https://github.com/weilidai2001/eink-word-tiles",
+    "blurb": "Spell words with seven letter tiles and land on the bonus squares. It explains every step and hints when you're stuck. Play a friend or ten computer friends.",
+    "facts": ["1-2 players", "Ages 5+", "Works offline"]
+  },
+  {
     "id": "learn-chinese-game",
     "section": "learn",
     "title": "Learn Chinese Characters",

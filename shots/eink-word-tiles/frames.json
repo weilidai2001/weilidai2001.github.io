@@ -1,0 +1,31 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Stuck? Hint puts a good word on the board"
+    },
+    {
+      "file": "2.png",
+      "caption": "Tap the line under the board to see how a word scores"
+    },
+    {
+      "file": "3.png",
+      "caption": "A picture guide for players who have never played"
+    },
+    {
+      "file": "4.png",
+      "caption": "Ten computer friends, from age five to grown-up"
+    },
+    {
+      "file": "5.png",
+      "caption": "Two players share one tablet, and each keeps their letters hidden"
+    },
+    {
+      "file": "6.png",
+      "caption": "Or play on two devices with a four-digit room code"
+    }
+  ]
+}
