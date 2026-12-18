@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Step through the replay: which card was used"
+    },
+    {
+      "file": "2.png",
+      "caption": "Teach Pip a rule: each card reads like a sentence"
+    },
+    {
+      "file": "3.png",
+      "caption": "A lost run points to the turn that mattered"
+    },
+    {
+      "file": "4.png",
+      "caption": "Change one card, then compare the two runs"
+    },
+    {
+      "file": "5.png",
+      "caption": "Six islands, one idea each"
+    }
+  ]
+}

@@ -148,6 +148,16 @@
     "facts": ["1 player", "Age 8 and up", "11 experiments"]
   },
   {
+    "id": "creature-strategy-lab",
+    "section": "learn",
+    "title": "Creature Strategy Lab",
+    "short": "Creature Lab",
+    "url": "https://weilidai2001.github.io/creature-strategy-lab/",
+    "repo": "https://github.com/weilidai2001/creature-strategy-lab",
+    "blurb": "Teach your creature a rule instead of tapping fast: IF the horns glow, Guard. Run the battle, step through the replay to find the turn that mattered, then change one card and compare.",
+    "facts": ["1 player", "Age 8 and up", "6 islands"]
+  },
+  {
     "id": "tank-wars-game-2d",
     "section": "laptop",
     "title": "Battle City 2D",
