@@ -1,0 +1,27 @@
+{
+  "device": "tablet",
+  "width": 600,
+  "height": 800,
+  "frames": [
+    {
+      "file": "1.png",
+      "caption": "Scrub the replay: the debugger explains every step"
+    },
+    {
+      "file": "2.png",
+      "caption": "Tap to plant: each plant becomes a program block"
+    },
+    {
+      "file": "3.png",
+      "caption": "Every run explains itself and asks what to try next"
+    },
+    {
+      "file": "4.png",
+      "caption": "Change one thing in Plan B, then compare"
+    },
+    {
+      "file": "5.png",
+      "caption": "Eleven experiments: where, what order, when and if"
+    }
+  ]
+}

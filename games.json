@@ -138,6 +138,16 @@
     "facts": ["1 player", "Ages 4-12"]
   },
   {
+    "id": "garden-defence-lab",
+    "section": "learn",
+    "title": "Garden Defence Lab",
+    "short": "Garden Lab",
+    "url": "https://weilidai2001.github.io/garden-defence-lab/",
+    "repo": "https://github.com/weilidai2001/garden-defence-lab",
+    "blurb": "Defend a garden by writing a plan, not by tapping fast. Run the battle, scrub the replay back and forth to see why it worked, then change one thing and compare. Ends with WAIT UNTIL, IF and AND / OR.",
+    "facts": ["1 player", "Age 8 and up", "11 experiments"]
+  },
+  {
     "id": "tank-wars-game-2d",
     "section": "laptop",
     "title": "Battle City 2D",
