@@ -1,0 +1,16 @@
+[
+  {
+    "id": "toy-stall",
+    "title": "The Balancing Toy Stall",
+    "url": "https://weilidai2001.github.io/simulation-xmas-market-stall/",
+    "repo": "https://github.com/weilidai2001/simulation-xmas-market-stall",
+    "action": "Visit the stall",
+    "image": {
+      "small": "images/toy-stall-720.jpg",
+      "large": "images/toy-stall.jpg",
+      "alt": "A wooden Christmas market hut hung with garlands and lights, its shelves full of painted balancing toys"
+    },
+    "blurb": "A Christmas market stall in 3D, with 23 balancing toys under a ceiling of glass baubles. Look around, set a toy rocking, or pick one up and turn it round. It works with a mouse and keyboard, or by touch on a phone.",
+    "note": "Fan-made recreation. Not a shop, and not connected with one."
+  }
+]

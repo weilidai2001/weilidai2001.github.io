@@ -295,10 +295,13 @@
       }, 200);
     });
     // Fonts or the icons can change heights after the first layout. The browser also jumps to
-    // the panel the URL names once the page loads, which on a phone hides the tiles: undo that.
+    // the panel the URL names once the page loads, which on a phone hides the tiles: undo that,
+    // unless the game was just picked on the front page, when its panel is what they came for.
+    var picked = fromHash() && document.referrer === location.protocol + '//' + location.host + '/';
     window.addEventListener('load', function () {
       fit();
-      if (window.pageYOffset) window.scrollTo(0, 0);
+      if (picked && (window.innerWidth || root.clientWidth) < NARROW) panels[current].scrollIntoView();
+      else if (window.pageYOffset) window.scrollTo(0, 0);
     });
     document.getElementById('clear').onclick = clearGhosting;
   } catch (err) {
