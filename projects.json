@@ -39,5 +39,19 @@
       "alt": "Three phones showing the game: a cat sitting in a suitcase, the title picture of a man flying to save his cat, and a map of missions with a balance on a watch"
     },
     "blurb": "London, 2037. Robots do the work and cats are taxed at £5,000 each. You have three months to find the money. An illustrated story where you choose which jobs to take, and find out what each choice says about work in the future. Made for a phone, and fine on a laptop."
+  },
+  {
+    "id": "kingston",
+    "title": "Kingston, Told in Thread",
+    "url": "https://weilidai2001.github.io/kingston-history/",
+    "repo": "https://github.com/weilidai2001/kingston-history",
+    "action": "Unroll the cloth",
+    "image": {
+      "small": "images/kingston-720.jpg",
+      "large": "images/kingston.jpg",
+      "alt": "Embroidered May Games dancers, a hobby horse and a piper around a maypole, under the stitched words A Merry May"
+    },
+    "blurb": "A thousand years of Kingston upon Thames as one long animated embroidery, from Saxon coronations to today's market. Press play and watch, or pull the cloth along yourself.",
+    "note": "The pictures come from a history panel put up in the town in 2002. Not an official Kingston site."
   }
 ]

@@ -27,9 +27,9 @@ GitHub Pages serves the `main` branch as it is, so commit the built pages too.
 
 Add it to `projects.json`, with a 1200x750 picture and a 720-wide copy in `images/`, and rebuild.
 One project fills the row; two or more sit two to a row. `note` is optional.
-`node tools/shoot-toy-stall.mjs`, `node tools/shoot-road-trainer.mjs` and
-`node tools/shoot-keep-my-cat.mjs` recapture their pictures (make the small copies with
-`sips -Z 720`).
+`node tools/shoot-toy-stall.mjs`, `node tools/shoot-road-trainer.mjs`,
+`node tools/shoot-keep-my-cat.mjs` and `node tools/shoot-kingston.mjs` recapture their pictures
+(make the small copies with `sips -Z 720`).
 
 ## The games page: made for e-ink
 
