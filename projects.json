@@ -53,5 +53,19 @@
     },
     "blurb": "A thousand years of Kingston upon Thames as one long animated embroidery, from Saxon coronations to today's market. Press play and watch, or pull the cloth along yourself.",
     "note": "The pictures come from a history panel put up in the town in 2002. Not an official Kingston site."
+  },
+  {
+    "id": "fruits",
+    "title": "Fruit, Rearranged",
+    "url": "https://weilidai2001.github.io/simulation-fruits/",
+    "repo": "https://github.com/weilidai2001/simulation-fruits",
+    "action": "Watch them change",
+    "image": {
+      "small": "images/fruits-720.jpg",
+      "large": "images/fruits.jpg",
+      "alt": "Six white boards on a wall: a lime is sliced and becomes an armchair, and strawberries and raspberries stack up into an ice lolly"
+    },
+    "blurb": "A lime becomes an armchair and an apple becomes a whale. Fourteen 3D animations of fruit, veg and coffee turning into something else. Let them play, or drag the slider to do it by hand.",
+    "note": "Fan-made, inspired by prints on a café wall. Not connected with any café."
   }
 ]
