@@ -67,5 +67,19 @@
     },
     "blurb": "A lime becomes an armchair and an apple becomes a whale. Fourteen 3D animations of fruit, veg and coffee turning into something else. Let them play, or drag the slider to do it by hand.",
     "note": "Fan-made, inspired by prints on a café wall. Not connected with any café."
+  },
+  {
+    "id": "car-castle",
+    "title": "Car Castle",
+    "url": "https://weilidai2001.github.io/simulation-car-castle/",
+    "repo": "https://github.com/weilidai2001/simulation-car-castle",
+    "action": "Start driving",
+    "image": {
+      "small": "images/car-castle-720.jpg",
+      "large": "images/car-castle.jpg",
+      "alt": "A toy castle on a bedroom floor: a round tower of wooden blocks, blue and orange decks with yellow gears, a ramp and arches, with a red car and four monster trucks around it"
+    },
+    "blurb": "A toy castle of wooden blocks and plastic track, rebuilt in 3D from the real one. Fly around it like an online map, or pick a car or monster truck and drive it up the ramp and through the walls. Works on a computer or a phone.",
+    "note": "Fan-made model. Not connected with the makers of the toys."
   }
 ]
