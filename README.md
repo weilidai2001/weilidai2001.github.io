@@ -29,7 +29,7 @@ Add it to `projects.json`, with a 1200x750 picture and a 720-wide copy in `image
 One project fills the row; two or more sit two to a row. `note` is optional.
 `node tools/shoot-toy-stall.mjs`, `node tools/shoot-road-trainer.mjs`,
 `node tools/shoot-keep-my-cat.mjs`, `node tools/shoot-kingston.mjs`,
-`node tools/shoot-fruits.mjs` and `node tools/shoot-car-castle.mjs` recapture their pictures (make the small copies with `sips -Z 720`).
+`node tools/shoot-fruits.mjs`, `node tools/shoot-car-castle.mjs` and `node tools/shoot-castle-parkour.mjs` recapture their pictures (make the small copies with `sips -Z 720`).
 
 ## The games page: made for e-ink
 

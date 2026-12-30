@@ -81,5 +81,19 @@
     },
     "blurb": "A toy castle of wooden blocks and plastic track, rebuilt in 3D from the real one. Fly around it like an online map, or pick a car or monster truck and drive it up the ramp and through the walls. Works on a computer or a phone.",
     "note": "Fan-made model. Not connected with the makers of the toys."
+  },
+  {
+    "id": "castle-parkour",
+    "title": "Castle Parkour",
+    "url": "https://weilidai2001.github.io/simulation-castle-parkour/",
+    "repo": "https://github.com/weilidai2001/simulation-castle-parkour",
+    "action": "Start climbing",
+    "image": {
+      "small": "images/castle-parkour-720.jpg",
+      "large": "images/castle-parkour.jpg",
+      "alt": "A toy castle of blue and orange decks on posts, with yellow gears, a chain bridge and an orange cone on top. A small figure in a red hood stands on a green and grey bridge"
+    },
+    "blurb": "Run, jump, grab and climb a toy plastic castle, rebuilt in 3D from the real one. Pick a figure, carry the flag to the highest tower and find 24 stars. Works on a computer or a phone.",
+    "note": "Fan-made model. Not connected with the makers of the toys."
   }
 ]
