@@ -95,5 +95,18 @@
     },
     "blurb": "Run, jump, grab and climb a toy plastic castle, rebuilt in 3D from the real one. Pick a figure, carry the flag to the highest tower and find 24 stars. Works on a computer or a phone.",
     "note": "Fan-made model. Not connected with the makers of the toys."
+  },
+  {
+    "id": "home-exercise",
+    "title": "Home Exercise Coach",
+    "url": "https://weilidai2001.github.io/simulation-home-exercise/",
+    "repo": "https://github.com/weilidai2001/simulation-home-exercise",
+    "action": "Start exercising",
+    "image": {
+      "small": "images/home-exercise-720.jpg",
+      "large": "images/home-exercise.jpg",
+      "alt": "A 3D figure at the bottom of a push-up on a blue mat, with red lines showing a straight body and elbows over the wrists"
+    },
+    "blurb": "Learn 27 home exercises from a 3D figure you can look at from any angle: push-ups, planks, sit-ups, dumbbells and moves with a chair. Then follow a guided workout that counts the reps and times the rests. Works on a computer or a phone."
   }
 ]
