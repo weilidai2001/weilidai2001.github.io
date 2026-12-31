@@ -108,5 +108,18 @@
       "alt": "A 3D figure at the bottom of a push-up on a blue mat, with red lines showing a straight body and elbows over the wrists"
     },
     "blurb": "Learn 27 home exercises from a 3D figure you can look at from any angle: push-ups, planks, sit-ups, dumbbells and moves with a chair. Then follow a guided workout that counts the reps and times the rests. Works on a computer or a phone."
+  },
+  {
+    "id": "skating",
+    "title": "Roller Skating Coach",
+    "url": "https://weilidai2001.github.io/simulation-skating/",
+    "repo": "https://github.com/weilidai2001/simulation-skating",
+    "action": "Start skating",
+    "image": {
+      "small": "images/skating-720.jpg",
+      "large": "images/skating.jpg",
+      "alt": "A 3D skater in a helmet and pads pushing out to the side, with orange and blue tracks on the floor behind the skates"
+    },
+    "blurb": "Learn to roller skate from a 3D skater you can look at from any angle: 15 moves, from standing up and falling safely to stops, crossovers and going backwards. See where each foot rolls and which one carries your weight, then follow a guided lesson. Works on a computer or a phone."
   }
 ]
