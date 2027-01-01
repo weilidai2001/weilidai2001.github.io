@@ -121,5 +121,19 @@
       "alt": "A 3D skater in a helmet and pads pushing out to the side, with orange and blue tracks on the floor behind the skates"
     },
     "blurb": "Learn to skate, on inline or quad skates, from a 3D skater you can look at from any angle: 15 moves, from standing up and falling safely to stops, crossovers and going backwards. See where each foot rolls and which one carries your weight, then follow a guided lesson with a spoken coach. Works on a computer or a phone."
+  },
+  {
+    "id": "murals",
+    "title": "Into the Murals",
+    "url": "https://weilidai2001.github.io/simulation-murals/",
+    "repo": "https://github.com/weilidai2001/simulation-murals",
+    "action": "Fly in",
+    "image": {
+      "small": "images/murals-720.jpg",
+      "large": "images/murals.jpg",
+      "alt": "Crested dinosaurs, some striped orange and some blue-green, drinking, wading and resting at a river with forest and hills behind"
+    },
+    "blurb": "Three museum murals of dinosaurs, rebuilt as one 3D landscape. Click a painting to fly into it: an ambush in a forest, herds at a river and a pack hunt in a canyon. Take the guided tour or steer yourself. Works on a computer or a phone.",
+    "note": "Fan-made, from photos of murals that belong to their artist. Not connected with the artist or the museum."
   }
 ]
